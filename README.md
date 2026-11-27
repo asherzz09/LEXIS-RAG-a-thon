@@ -53,7 +53,7 @@ Students at **Bosscoder School of Technology** juggle **WhatsApp groups, Excel s
 
 ### Why it's different
 
-| | Traditional Portals | Generic Chatbots | **Campus Copilot + Lexis** |
+| | Traditional Portals | Generic Chatbots | **BST Portal + Lexis** |
 |---|:---:|:---:|:---:|
 | Personalized to your USN & section | ✅ | ❌ | ✅ |
 | Answers in natural language | ❌ | ✅ | ✅ |
