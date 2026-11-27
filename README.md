@@ -373,6 +373,18 @@ B.Tech in Computer Science & Engineering (AI & ML) · Batch 2026
 
 ---
 
+## 👥 Team Members
+
+| # | Name |
+|:---:|---|
+| 1 | Arsh Shukla |
+| 2 | Yashraj Gurejani |
+| 3 | Ayush Chaudhary |
+| 4 | Shaurya Tripathi |
+| 5 | Yash Khemnani |
+
+---
+
 ## 📄 License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
