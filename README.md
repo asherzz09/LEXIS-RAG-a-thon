@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/e0e54c43-f8ff-432d-a2f3-27bb4a2fa4d2" />
+<img width="75" height="70" alt="image" src="https://github.com/asherzz09/bst/blob/main/download.png" />
 
 
 # 🎓 Bosscoder School of Technology
@@ -30,7 +30,7 @@
 ![Real-time Data](https://img.shields.io/badge/Data-Real--time-2E7D32?style=flat-square)
 ![Made in Bengaluru](https://img.shields.io/badge/Made_in-Bengaluru-172A46?style=flat-square)
 
-### 🌐 [Live Demo → Open the Portal](https://express-chestnut-jxgg2nc.tmp.now/login)
+### 🌐 [Live Demo → Open the Portal](https://frontend-cyan-mu-83.vercel.app/)
 
 [**Features**](#features) · [**Lexis AI**](#lexis) · [**Architecture**](#architecture) · [**Login**](#login) · [**API**](#api) · [**Roadmap**](#roadmap)
 
@@ -291,7 +291,7 @@ The portal is live, so there is nothing to install. Sign in with just **two cred
 
 **Steps to log in:**
 
-1. Open the **[live portal](https://express-chestnut-jxgg2nc.tmp.now/login)**
+1. Open the **[live portal](https://frontend-cyan-mu-83.vercel.app/)**
 2. Enter your **Email ID**
 3. Enter your **USN** in the password field
 4. Click **Login**. The portal loads your section, timetable, real-time attendance, marks and assignments automatically.
